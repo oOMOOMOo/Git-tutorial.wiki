@@ -16,7 +16,7 @@ see git tutorial
 - Anaconda
 - Jupyter Notebook/Lab
 - Git in Jupyter Lab
-- Jupyter
+- Jupytext
 - Git in VScode (not mandatory)
 ## [Basic Knowledge](https://github.com/oOMOOMOo/Git-tutorial/wiki/02-Basic-Knowledge)
 - some basic command
