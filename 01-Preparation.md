@@ -30,9 +30,11 @@
   - 安装
     1. pip  
       `pip install --upgrade jupyterlab jupyterlab-git`
+
       `jupyter lab build`
     2. conda  
       `conda install -c conda-forge jupyterlab jupyterlab-git`
+
       `jupyter lab build`
 
 5. Jupytext
