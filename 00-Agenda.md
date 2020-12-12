@@ -4,8 +4,10 @@
 - how to create branch
 see git tutorial
 - how to make pull requests  
+
 see git tutorial
 -  code review  
+
 see git tutorial
 ## Software preparation
 - Git
