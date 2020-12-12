@@ -9,7 +9,7 @@ see git tutorial
 -  code review  
 
 see git tutorial
-## Software preparation
+## [Software preparation](https://github.com/oOMOOMOo/Git-tutorial/wiki/01-Preparation)
 - Git
 - Github
 - VScode (not mandatory)
@@ -18,9 +18,9 @@ see git tutorial
 - Git in Jupyter Lab
 - Jupyter
 - Git in VScode (not mandatory)
-## Basic Knowledge
+## [Basic Knowledge](https://github.com/oOMOOMOo/Git-tutorial/wiki/02-Basic-Knowledge)
 - some basic command
-## Git
+## [Git](https://github.com/oOMOOMOo/Git-tutorial/wiki/03-Git)
 - initialise
 - create branch
     - create branch
