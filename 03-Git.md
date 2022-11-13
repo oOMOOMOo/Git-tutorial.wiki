@@ -19,6 +19,24 @@ git add -p FILE_NAME #
 ```
 git commit -m "Comment"
 ```
+4. git push
+```
+git push
+```
+or
+```
+git push -u origin localBranch:remoteBranch
+```
+or without set-upstream
+```
+git push origin localBranch:remoteBranch
+```
+
+5. Pull
+```
+git pull <remote>:<branch_name>
+```
+
 ### git tracks files not folders
 .gitignore
 .keep
